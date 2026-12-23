@@ -429,7 +429,8 @@ main {
   border-radius: 0;
   box-shadow: none;
 }
-.scratch-demo .code-sample-img {
+.scratch-demo .gameplay-video {
+  display: block;
   width: 100%;
   max-width: 480px;
   height: auto;
@@ -438,6 +439,7 @@ main {
   mix-blend-mode: normal;
   background: transparent;
 }
+
 
 /* Add small notch on the left and socket below to mimic Scratch blocks */
 .scratch-block::before {
